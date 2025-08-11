@@ -1,0 +1,20 @@
+{
+  "input_dim": 6,
+  "n_head": 3,
+  "h_dim": 2,
+  "bias": false,
+  "block_size": 800,
+  "batch_size": 64,
+  "min_periods_in_block_size": 3,
+  "v_shift": 1,
+  "v_ban": 0,
+  "complex": true,
+  "norm_keys": false,
+  "scale_keys": false,
+  "norm_vals": false,
+  "attn_scale": 50,
+  "out_proj": true,
+  "out_sum": false,
+  "emb": false,
+  "eval_batch_size": 5
+}
